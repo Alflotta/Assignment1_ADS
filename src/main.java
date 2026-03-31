@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
 public class main {
-    /*  Task1
+    /* Task1
     public static int squ(int n){
         if (n <= 0 ) return 0;
         int result=n*n;
